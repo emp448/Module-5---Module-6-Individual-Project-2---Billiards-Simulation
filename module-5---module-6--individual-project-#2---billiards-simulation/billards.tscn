@@ -1,0 +1,76 @@
+[gd_scene load_steps=19 format=3 uid="uid://bjwsp2vadvd1u"]
+
+[ext_resource type="PackedScene" uid="uid://pri6x75wjgtc" path="res://1 ball.blend" id="1_a0chk"]
+[ext_resource type="PackedScene" uid="uid://bwe82hitw5cjp" path="res://2 ball.blend" id="2_mmd4r"]
+[ext_resource type="PackedScene" uid="uid://bg6gh0blueaxt" path="res://3 ball.blend" id="3_raj2j"]
+[ext_resource type="PackedScene" uid="uid://cdi12dsvlcc83" path="res://4 ball.blend" id="4_lr14d"]
+[ext_resource type="PackedScene" uid="uid://biqcpn1exmdhm" path="res://5 ball.blend" id="5_1jmxl"]
+[ext_resource type="PackedScene" uid="uid://d5c4o1kwqoiq" path="res://6 ball.blend" id="6_o7f43"]
+[ext_resource type="PackedScene" uid="uid://dlh1y70rm8oty" path="res://7 ball.blend" id="7_m28kg"]
+[ext_resource type="PackedScene" uid="uid://rltr14axb03o" path="res://8 ball.blend" id="8_xkvyb"]
+[ext_resource type="PackedScene" uid="uid://b28wjnhfphjyg" path="res://9 ball.blend" id="9_pw0tj"]
+[ext_resource type="PackedScene" uid="uid://dgmrm76bwl7am" path="res://10 ball.blend" id="10_a0wtx"]
+[ext_resource type="PackedScene" uid="uid://ceclkd5bal4ib" path="res://11 ball.blend" id="11_8rpm2"]
+[ext_resource type="PackedScene" uid="uid://b5ihrt4nwv3yw" path="res://12 ball.blend" id="12_ox2f1"]
+[ext_resource type="PackedScene" uid="uid://demjg3uq64rkd" path="res://13 ball.blend" id="13_fuge6"]
+[ext_resource type="PackedScene" uid="uid://d2p7vnngq4veo" path="res://14 ball.blend" id="14_ueaas"]
+[ext_resource type="PackedScene" uid="uid://b4km4hwa4svwk" path="res://15 ball.blend" id="15_pjo11"]
+[ext_resource type="PackedScene" uid="uid://c7ca4poetutmt" path="res://Cue Ball.blend" id="16_g6fod"]
+[ext_resource type="PackedScene" uid="uid://g8ecyejtg5n8" path="res://Pool Cue.blend" id="17_ybg4q"]
+[ext_resource type="PackedScene" uid="uid://dnfjgfr2hbq5w" path="res://Pool Table.blend" id="18_tpptp"]
+
+[node name="Billards" type="Node3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.00171459, -0.00313437, 0.00379264)
+
+[node name="1 ball" parent="." instance=ExtResource("1_a0chk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0291836, 0.136854, 0.57062)
+
+[node name="2 ball" parent="." instance=ExtResource("2_mmd4r")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0291836, 0.136854, 0.57062)
+
+[node name="3 ball" parent="." instance=ExtResource("3_raj2j")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0291836, 0.136854, 0.57062)
+
+[node name="4 ball" parent="." instance=ExtResource("4_lr14d")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0291836, 0.136854, 0.57062)
+
+[node name="5 ball" parent="." instance=ExtResource("5_1jmxl")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0291836, 0.136854, 0.57062)
+
+[node name="6 ball" parent="." instance=ExtResource("6_o7f43")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0291836, 0.136854, 0.57062)
+
+[node name="7 ball" parent="." instance=ExtResource("7_m28kg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0291836, 0.136854, 0.57062)
+
+[node name="8 ball" parent="." instance=ExtResource("8_xkvyb")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0291836, 0.136854, 0.57062)
+
+[node name="9 ball" parent="." instance=ExtResource("9_pw0tj")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0291836, 0.136854, 0.57062)
+
+[node name="10 ball" parent="." instance=ExtResource("10_a0wtx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0291836, 0.136854, 0.57062)
+
+[node name="11 ball" parent="." instance=ExtResource("11_8rpm2")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0291836, 0.136854, 0.57062)
+
+[node name="12 ball" parent="." instance=ExtResource("12_ox2f1")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0291836, 0.136854, 0.57062)
+
+[node name="13 ball" parent="." instance=ExtResource("13_fuge6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0291836, 0.136854, 0.57062)
+
+[node name="14 ball" parent="." instance=ExtResource("14_ueaas")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0291836, 0.136854, 0.57062)
+
+[node name="15 ball" parent="." instance=ExtResource("15_pjo11")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0291836, 0.136854, 0.57062)
+
+[node name="Cue Ball" parent="." instance=ExtResource("16_g6fod")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.1, -0.8)
+
+[node name="Pool Cue" parent="." instance=ExtResource("17_ybg4q")]
+transform = Transform3D(1, 0, 0, 0, 0.988975, -0.148086, 0, 0.148086, 0.988975, 0, 0.2, -1.5112)
+
+[node name="Pool Table" parent="." instance=ExtResource("18_tpptp")]
